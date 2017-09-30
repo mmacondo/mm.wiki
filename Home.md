@@ -1,4 +1,3 @@
-Welcome to the mm wiki!
 华为		不招
 中兴		测评中
 松下	9月28日	已投递
